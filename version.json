@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "0.16.0-gate1",
-  "sha256": "f26548613171b8ec898adcd8aa17dd219e1e5efddd8f6c3770d26815f14cd6b1",
-  "notes": "صوت طبيعي من السيرفر / קול טבעי מהשרת",
+  "versionCode": 32,
+  "versionName": "0.17.0-gate1",
+  "sha256": "074b528cd298300b448de3df266f02973f445a38275fac4e1d8378a202cfd604",
+  "notes": "أزرار المقود (صوت/هاتف)، تشغيل السور، ردود AI أقصر / כפתורי הגה, סורות, תשובות AI קצרות",
   "apk": "https://raw.githubusercontent.com/YamanHero/Leon-update/main/LeonSmartDrive.apk"
 }
