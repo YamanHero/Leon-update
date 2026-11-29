@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "0.17.0-gate1",
-  "sha256": "074b528cd298300b448de3df266f02973f445a38275fac4e1d8378a202cfd604",
-  "notes": "أزرار المقود (صوت/هاتف)، تشغيل السور، ردود AI أقصر / כפתורי הגה, סורות, תשובות AI קצרות",
+  "versionCode": 33,
+  "versionName": "0.17.1-gate1",
+  "sha256": "00beae4774ef1acd90e58d7d6a0bb81cfaf13b6fc85420d2506f495e1a8fef6e",
+  "notes": "إصلاح عاجل: شاشة الصوت كانت تطلع مع كل لمسة / תיקון דחוף: מסך הקול נפתח בכל נגיעה",
   "apk": "https://raw.githubusercontent.com/YamanHero/Leon-update/main/LeonSmartDrive.apk"
 }
