@@ -1,9 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "0.17.2-gate1",
-  "sha256": "ce8544746a215eb1af97952055a24b6ae6835476a62a1ab1b82484f119226f39",
-  "notes": "תיקון דחוף + הגנות: כפתור הגה שנלמד בטעות לא יוכל לחסום את המסך / إصلاح عاجل وحماية",
-  "apk": "https://raw.githubusercontent.com/YamanHero/Leon-update/main/LeonSmartDrive.apk",
-  "criticalBelow": 34,
-  "wheelKeysOffBelow": 33
+  "versionCode": 35,
+  "versionName": "0.18.0-gate1",
+  "sha256": "85d6eaa3b7f1c6a075aaa11ce07a01e157fe466f4e3b446f5675b513d0a6aaa3",
+  "notes": "עיצוב TEYES Vision, שורת מידע חדשה מעל הרכב, כפתור Vision",
+  "apk": "https://raw.githubusercontent.com/YamanHero/Leon-update/main/LeonSmartDrive.apk"
 }
