@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "0.18.0-gate1",
-  "sha256": "85d6eaa3b7f1c6a075aaa11ce07a01e157fe466f4e3b446f5675b513d0a6aaa3",
-  "notes": "עיצוב TEYES Vision, שורת מידע חדשה מעל הרכב, כפתור Vision",
+  "versionCode": 36,
+  "versionName": "0.18.1-gate1",
+  "sha256": "88248b40b18939825832389e338687a1ce745ae4edd47670da54c2201d1c83bb",
+  "notes": "חזרה לגרסה קודמת, תיקוני קוד וחיסכון בכתיבה לזיכרון",
   "apk": "https://raw.githubusercontent.com/YamanHero/Leon-update/main/LeonSmartDrive.apk"
 }
