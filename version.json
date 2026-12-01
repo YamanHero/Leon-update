@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "0.18.2-gate1",
-  "sha256": "d6b37fe4727f0887ce4f634bf38e994565c3b2719cd92f1c7dbc8c87023d202f",
-  "notes": "הגנה כפולה: מסך הקול לא יכול להפעיל שוב את כפתור ההגה",
+  "versionCode": 39,
+  "versionName": "0.19.0-gate1",
+  "sha256": "cb6a344cdfeda4d7133024a66c62626455ff1a256829997eb8fa24c46bbdb0ca",
+  "notes": "מקומות ואירועים בסביבה, בשקט, בזמן נסיעה",
   "apk": "https://raw.githubusercontent.com/YamanHero/Leon-update/main/LeonSmartDrive.apk"
 }
