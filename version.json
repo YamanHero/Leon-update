@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "0.20.0-gate1",
-  "sha256": "72f2eee59a1749b0d5f4f68a3262f2854c7b71a45415952ed5f1e0276216804d",
-  "notes": "עיצוב חדש Lunar: מפה חיה במרכז, טיטניום כהה וסגול-ירח, סרגל שקט עם דבר איתי באמצע. נושאים אחרים בהגדרות → ערכת צבעים.",
+  "versionCode": 42,
+  "versionName": "0.20.1-gate1",
+  "sha256": "dc1b7823f7f7a54769254e35edf90778782028f5af41d83043076ef84805d4ca",
+  "notes": "מפה מסתובבת עם הרכב + הפנייה הבאה מ-Waze על המפה, שמות רחובות בעברית, כרטיס רכב נקי, תמונת שיר/תוכנית.",
   "apk": "https://raw.githubusercontent.com/YamanHero/Leon-update/main/LeonSmartDrive.apk"
 }
