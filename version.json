@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "0.20.1-gate1",
-  "sha256": "dc1b7823f7f7a54769254e35edf90778782028f5af41d83043076ef84805d4ca",
-  "notes": "מפה מסתובבת עם הרכב + הפנייה הבאה מ-Waze על המפה, שמות רחובות בעברית, כרטיס רכב נקי, תמונת שיר/תוכנית.",
+  "versionCode": 43,
+  "versionName": "0.20.2-gate1",
+  "sha256": "44462ab58c0ea63bdf4bd4c0911a77118e4b05f87df9f460a4d0ec6d02e1b8f5",
+  "notes": "הגדרות לא קופצות יותר לראש הרשימה; המפה מציגה למה היא ריקה (אין אינטרנט / GPS / שרת) ועוברת לבד למקור השני.",
   "apk": "https://raw.githubusercontent.com/YamanHero/Leon-update/main/LeonSmartDrive.apk"
 }
