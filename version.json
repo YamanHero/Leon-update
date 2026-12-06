@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "0.20.3-gate1",
-  "sha256": "6d4d4f0b9e94f026270e4c3d8c2be975ce58a4216244878c6fa644a1592a304d",
-  "notes": "הגדרות רכב מהמסך הראשי (בסרגל התחתון) + שורת לחץ אוויר בגלגלים בכרטיס הרכב.",
+  "versionCode": 45,
+  "versionName": "0.20.4-gate1",
+  "sha256": "6b8eb8a3881ac3d0f22dbf8f5f4cc4cb9a4f14bb77d69428adbebfca4435099f",
+  "notes": "בית ועבודה: כפתורים במפה (לחיצה = ניווט, לחיצה ארוכה = שינוי) ובהגדרות; הכתובות מגיעות מהשרת הפרטי.",
   "apk": "https://raw.githubusercontent.com/YamanHero/Leon-update/main/LeonSmartDrive.apk"
 }
