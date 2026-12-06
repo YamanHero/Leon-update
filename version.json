@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "0.20.2-gate1",
-  "sha256": "44462ab58c0ea63bdf4bd4c0911a77118e4b05f87df9f460a4d0ec6d02e1b8f5",
-  "notes": "הגדרות לא קופצות יותר לראש הרשימה; המפה מציגה למה היא ריקה (אין אינטרנט / GPS / שרת) ועוברת לבד למקור השני.",
+  "versionCode": 44,
+  "versionName": "0.20.3-gate1",
+  "sha256": "6d4d4f0b9e94f026270e4c3d8c2be975ce58a4216244878c6fa644a1592a304d",
+  "notes": "הגדרות רכב מהמסך הראשי (בסרגל התחתון) + שורת לחץ אוויר בגלגלים בכרטיס הרכב.",
   "apk": "https://raw.githubusercontent.com/YamanHero/Leon-update/main/LeonSmartDrive.apk"
 }
